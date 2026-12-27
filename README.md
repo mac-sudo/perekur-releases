@@ -1,6 +1,6 @@
-# Перекур · 0.8.0
+# Перекур · 0.9.0
 
-[Скачать APK для Android 8.0 и выше](https://raw.githubusercontent.com/mac-sudo/perekur-releases/main/perekur.apk?code=21)
+[Скачать APK для Android 8.0 и выше](https://raw.githubusercontent.com/mac-sudo/perekur-releases/main/perekur.apk?code=22)
 
 Откройте скачанный файл и подтвердите установку. Если «Перекур» уже установлен, оставьте его на телефоне и выберите «Обновить».
 
@@ -8,4 +8,4 @@
 
 SHA-256 файла
 
-`1378748d7015aa4accc3c02d283f99bc4cb028645f298a108d7c2eae1bc39a49`
+`2e5353ef4a9dfd89c776b42a9a88e28a72df82591d50fab4f9dee32d479bc418`
